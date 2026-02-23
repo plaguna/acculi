@@ -1,0 +1,19 @@
+{
+  "name": "acculi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "prepack": "npm run build && npm run package",
+    "package": "node package.mjs"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1",
+    "esbuild": "^0.25.9",
+    "@biomejs/biome": "^2.3.14"
+  }
+}

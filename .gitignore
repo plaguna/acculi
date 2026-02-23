@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Release files
+release/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Package manager lock files (keep one, delete the other)
+# Uncomment the one you prefer:
+# pnpm-lock.yaml
+# package-lock.json
